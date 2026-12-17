@@ -13,4 +13,4 @@ No historical production incidents, fixes, or reverts were visible in Git. The e
 | 4 | A later local edit became clean when an earlier push was acknowledged. | SQLite example: made version A dirty, treated it as the outgoing snapshot, wrote version B, then ran the sample acknowledgement. It copied B’s current stamp into `synchronized_at`. | Proposed fix is to mark only the acknowledged snapshot clean without clearing a newer local edit. Add a controlled in-flight edit test. | Reproduced in example. Application impact unverified. |
 | 5 | A child skipped for a missing parent never reappears. | §3 says to retry. A proposed cursor-based pull could move beyond a skipped row if that retry has no durable record. | Specify retry independently of cursor advancement or confirm the scoped pull rereads skipped children. Test parent-later and permission filtering. | Suspected for future delta pull. |
 
-Source for all stories is [database design choices](../db-design-choices.md), §§3, 5, and 6.
+Source for all stories is [database design choices](../../design/db-design-choices.md), §§3, 5, and 6.

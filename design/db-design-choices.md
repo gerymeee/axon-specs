@@ -363,7 +363,7 @@ CREATE INDEX IF NOT EXISTS idx_note_workspace ON note (workspace_uuid);
 
 ## 10. Axon MVP on Supabase
 
-The [accepted business logic](business-logic-v1.1.md) requires the server to accept a waiting
+The [accepted business logic](../analysis/business-logic-v1.1.md) requires the server to accept a waiting
 pin before it becomes visible. The offline-first patterns in sections 1–8 apply to data that
 can safely synchronize. Axon can cache eligible routes and keep a retry UUID locally. Waiting
 pins, pickup prompts, account access, and moderation are online, server-authoritative operations.

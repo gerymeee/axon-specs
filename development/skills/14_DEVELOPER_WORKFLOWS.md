@@ -5,7 +5,7 @@
 
 ### 1. Inspect the baseline
 
-1. Read [the ecosystem instructions](../../AGENTS.md), 01, and the participating repositories’ instructions. This identifies which application owns each piece of the change.
+1. Read [the ecosystem instructions](../../../AGENTS.md), 01, and the participating repositories’ instructions. This identifies which application owns each piece of the change.
 2. From each repository root, run `git status --short --branch` and `git log --all --oneline`. If Git reports dubious ownership for a checkout you have verified, use the per-command form `git -c "safe.directory=D:/absolute/path/to/axon-repository" status --short --branch` with its resolved absolute path. This keeps trust scoped to the intended repository and command.
 3. Locate manifests, setup commands, and the latest run evidence once source exists. No application startup steps can be verified on this baseline. Use the in-memory design drill in 11 to validate the example logic independently.
 4. Add what surprised you to `INBOX.md`.

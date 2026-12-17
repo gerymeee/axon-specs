@@ -7,10 +7,10 @@ Axon’s repository instructions assign the web and Android clients to their own
 
 | Component | Responsibility and evidence |
 |---|---|
-| [axon-android](../../axon-android/AGENTS.md) | Android application. SQLite is the client database in the design ([database choices](../db-design-choices.md), §1). |
-| [axon-web](../../axon-web/AGENTS.md) | Web application, including regulatory compliance responsibilities. Its persistence and routing are unspecified. |
-| [axon-api](../../axon-api/AGENTS.md) | Connects both clients to the Supabase database API. The design places server-derived attribution and scoped exchange across this boundary (see 09). |
-| [axon-specs](../AGENTS.md) | Product requirements, design rationale, and release policy. See [business logic](../business-logic-v1.0.md) for draft requirements. |
+| [axon-android](../../../axon-android/AGENTS.md) | Android application. SQLite is the client database in the design ([database choices](../../design/db-design-choices.md), §1). |
+| [axon-web](../../../axon-web/AGENTS.md) | Web application, including regulatory compliance responsibilities. Its persistence and routing are unspecified. |
+| [axon-api](../../../axon-api/AGENTS.md) | Connects both clients to the Supabase database API. The design places server-derived attribution and scoped exchange across this boundary (see 09). |
+| [axon-specs](../../AGENTS.md) | Product requirements, design rationale, and release policy. See [business logic](../../analysis/business-logic-v1.0.md) for draft requirements. |
 
 **Documented sync flow.** Create or change a client record using its UUID and bump its change stamp. Push dirty records through the API. Resolve conflicts at the server and return the scoped rows, including tombstones. Pull applies eligible incoming rows, preserves dirty local edits, and retries children whose parents are missing. See 04 #1–#6.
 

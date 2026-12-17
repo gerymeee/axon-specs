@@ -3,7 +3,7 @@
 **Purpose:** Read before changing identity, relationships, sync fields, or a migration.
 **Confidence note:** Verified against the Axon working-tree documentation baseline on 2026-11-23. Application code was unavailable. The code wins (see [16](16_ENGINEERING_PRINCIPLES.md)).
 
-[Database design choices](../db-design-choices.md) §§1–9 describe the design. The table names below are examples. The deployed schema and migration history are unavailable.
+[Database design choices](../../design/db-design-choices.md) §§1–9 describe the design. The table names below are examples. The deployed schema and migration history are unavailable.
 
 | Example or field | Role and why it matters |
 |---|---|

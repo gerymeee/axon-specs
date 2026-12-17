@@ -3,7 +3,7 @@
 **Purpose:** Review access and data boundaries when defining a feature, route, or sync operation.
 **Confidence note:** Verified against the Axon working-tree documentation baseline on 2026-11-23. Application code was unavailable. The code wins (see [16](16_ENGINEERING_PRINCIPLES.md)).
 
-[Business logic](../business-logic-v1.0.md) calls for Google Sign-In and security and privacy by design. It names Data Privacy Act compliance, location protection, retention limits, no per-user trails, aggregation thresholds, and consent for resale. Those are stated requirements. This handoff provides no compliance determination, retention period, or approved threshold.
+[Business logic](../../analysis/business-logic-v1.0.md) calls for Google Sign-In and security and privacy by design. It names Data Privacy Act compliance, location protection, retention limits, no per-user trails, aggregation thresholds, and consent for resale. Those are stated requirements. This handoff provides no compliance determination, retention period, or approved threshold.
 
 | Review surface | Design and reason |
 |---|---|

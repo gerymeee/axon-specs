@@ -3,7 +3,7 @@
 **Purpose:** Identify likely sync costs and the correctness checks to preserve while measuring them.
 **Confidence note:** Verified against the Axon working-tree documentation baseline on 2026-11-23. Application code was unavailable. The code wins (see [16](16_ENGINEERING_PRINCIPLES.md)).
 
-No hard throughput, batch, payload, retention, or latency limits were established. [Database choices](../db-design-choices.md) describe the costs below. Axon measurements are unavailable.
+No hard throughput, batch, payload, retention, or latency limits were established. [Database choices](../../design/db-design-choices.md) describe the costs below. Axon measurements are unavailable.
 
 | Path | Design tradeoff and what to measure |
 |---|---|
